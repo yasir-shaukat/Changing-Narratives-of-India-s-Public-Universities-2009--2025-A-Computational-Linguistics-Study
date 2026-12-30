@@ -1,4 +1,4 @@
-# Changing Narratives of India's Public Universities, 2009--2025: A Computational Linguistics Study of Media Coverage
+# Computational Grounded Theory for News Framing: Longitudinal Framing of India’s Public Universities in News Media (2009-2025)
 
 This repository contains the code and analysis pipeline for our longitudinal study of how English-language news outlets frame major national public universities in India.
 
